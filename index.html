@@ -1,27 +1,29 @@
+<!DOCTYPE html>
 
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Damaged Rabbit - Indie Game Studio</title>
-    <meta name="description" content="Damaged Rabbit is an indie development team focusing on technical quality and optimization. Creators of Neon Light and Expedition.">
+    <meta name="description" content="Damaged Rabbit is an indie development team focusing on technical quality and optimization. Creators of Neon Light and Farforge.">
 
     <!-- Open Graph / Facebook / Discord (Для красивых превью ссылок) -->
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://damagedrabbit.github.io/">
+    <meta property="og:url" content="https://www.damagedrabbit.cloudns.pro/">
     <meta property="og:title" content="Damaged Rabbit - Optimization over Monetization">
     <meta property="og:description" content="We develop games of different genres for any platform, focusing on the technical quality.">
-    <meta property="og:image" content="https://placehold.co/1200x630/0a0a0a/e53e3e?text=Damaged+Rabbit">
+    <meta property="og:image" content="https://www.damagedrabbit.cloudns.pro/resources/og-image.png">
 
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:url" content="https://damagedrabbit.github.io/">
+    <meta property="twitter:url" content="https://www.damagedrabbit.cloudns.pro/">
     <meta property="twitter:title" content="Damaged Rabbit - Indie Game Studio">
     <meta property="twitter:description" content="We develop games of different genres for any platform, focusing on the technical quality.">
-    <meta property="twitter:image" content="https://placehold.co/1200x630/0a0a0a/e53e3e?text=Damaged+Rabbit">
+    <meta property="twitter:image" content="https://www.damagedrabbit.cloudns.pro/resources/og-image.png">
 
     <!-- Favicon (SVG Кролик) -->
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22white%22><path d=%22M12 2L2 7L7 22L17 22L22 7L12 2Z%22/></svg>">
+    <link rel="icon" type="image/png" href="resources/icon-180.png">
+    <link rel="apple-touch-icon" href="resources/icon-180.png">
 
     <!-- Загрузка Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -369,76 +371,6 @@
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3), 0 0 15px rgba(229, 62, 62, 0.3);
         }
 
-        .placeholder-img {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background-color: #222;
-            color: #555;
-            font-weight: bold;
-            text-transform: uppercase;
-        }
-
-        /* Слайдер */
-        .slider-container { position: relative; }
-        .slider-wrapper {
-            display: flex;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            scroll-behavior: smooth;
-            -webkit-overflow-scrolling: touch;
-            scrollbar-width: none;
-            gap: 1rem;
-        }
-        .slider-wrapper::-webkit-scrollbar { display: none; }
-        .slide {
-            flex: 0 0 85%;
-            scroll-snap-align: center;
-            aspect-ratio: 16 / 9;
-        }
-        @media (min-width: 768px) {
-            .slide { flex: 0 0 45%; scroll-snap-align: start; }
-        }
-
-        .slider-btn {
-            position: absolute;
-            top: 50%;
-            transform: translateY(-50%);
-            z-index: 10;
-            background-color: rgba(0, 0, 0, 0.6);
-            color: white;
-            border: 1px solid var(--color-border);
-            border-radius: 9999px;
-            width: 2.5rem;
-            height: 2.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            cursor: pointer;
-            transition: background-color 0.3s ease;
-        }
-        .slider-btn:hover { background-color: var(--color-red); }
-        .slider-btn.prev { left: 0.5rem; }
-        .slider-btn.next { right: 0.5rem; }
-
-        /* Видео */
-        .video-container {
-            position: relative;
-            padding-bottom: 56.25%;
-            height: 0;
-            overflow: hidden;
-            border: 1px solid var(--color-border);
-            border-radius: 0.5rem;
-            background: #000;
-        }
-        .video-container iframe {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-        }
-
         /* Мобильное меню */
         #mobile-menu {
             transition: transform 0.3s ease-in-out;
@@ -467,9 +399,7 @@
 
             <!-- Логотип с Glitch-эффектом -->
             <a href="#" data-page="page-home" class="nav-link-logo text-2xl font-bold flex items-center group">
-                <!-- ИЗМЕНЕНИЕ: Замена SVG на IMG -->
-                <img src="resources/WebSiteLogo.svg" alt="Damaged Rabbit Logo" class="w-8 h-8 mr-2 text-white group-hover:text-red-500 transition-colors">
-                <!-- КОНЕЦ ИЗМЕНЕНИЯ -->
+                <img src="resources/logo.svg" alt="" class="h-12 w-auto mr-3">
                 <span class="glitch-hover" data-text="Damaged Rabbit">
                         Damaged <span class="text-red-500">Rabbit</span>
                     </span>
@@ -501,7 +431,7 @@
             <!-- Бургер (Мобильный) -->
             <button id="mobile-menu-toggle" class="md:hidden z-50 text-white p-2">
                 <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-4 6h16"></path>
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                 </svg>
             </button>
         </div>
@@ -562,7 +492,7 @@
                 <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 transform hover:scale-[1.02] transition-transform flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-6">
                     <!-- Аватар -->
                     <div class="flex-shrink-0">
-                        <img src="https://placehold.co/150x150/1a1a1a/e53e3e?text=DR" alt="Dark Rabbit" class="avatar-img w-32 h-32 rounded-full border-red-500 shadow-lg shadow-red-900/20" loading="lazy">
+                        <img src="resources/avatar-dark-rabbit.png" alt="Dark Rabbit" class="avatar-img w-32 h-32 rounded-full border-red-500 shadow-lg shadow-red-900/20" loading="lazy">
                     </div>
                     <!-- Контент -->
                     <div>
@@ -578,7 +508,7 @@
                 <div class="bg-gray-900 p-8 rounded-lg border border-gray-800 transform hover:scale-[1.02] transition-transform flex flex-col md:flex-row items-center md:items-start text-center md:text-left gap-6">
                     <!-- Аватар -->
                     <div class="flex-shrink-0">
-                        <img src="https://placehold.co/150x150/f0f0f0/3b82f6?text=WR" alt="White Rabbit" class="avatar-img w-32 h-32 rounded-full border-blue-500 shadow-lg shadow-blue-900/20" loading="lazy">
+                        <img src="resources/avatar-white-rabbit.png" alt="White Rabbit" class="avatar-img w-32 h-32 rounded-full border-blue-500 shadow-lg shadow-blue-900/20" loading="lazy">
                     </div>
                     <!-- Контент -->
                     <div>
@@ -600,11 +530,8 @@
             <h2 class="section-title" data-lang="gamesTitle">Our Games</h2>
 
             <!-- Neon Light Card -->
-            <div class="game-card my-8 md:flex">
-                <div class="md:w-1/3">
-                    <div class="placeholder-img w-full h-64 md:h-full"><span>Cover Art</span></div>
-                </div>
-                <div class="md:w-2/3 p-6 md:p-8 flex flex-col justify-center">
+            <div class="game-card my-8">
+                <div class="p-6 md:p-8 flex flex-col justify-center">
                     <h3 class="text-3xl font-bold mb-2" data-lang="gameNeonTitle">Neon Light</h3>
                     <div>
                         <span class="inline-block bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4" data-lang="platformAndroid">Android</span>
@@ -619,22 +546,22 @@
                 </div>
             </div>
 
-            <!-- Expedition Card -->
+            <!-- Farforge Card -->
             <div class="game-card my-8 md:flex">
                 <div class="md:w-1/3">
-                    <div class="placeholder-img w-full h-64 md:h-full"><span>Cover Art</span></div>
+                    <img src="resources/farforge-cover.webp" alt="Farforge" width="800" height="800" class="w-full h-64 md:h-full object-cover">
                 </div>
                 <div class="md:w-2/3 p-6 md:p-8 flex flex-col justify-center">
-                    <h3 class="text-3xl font-bold mb-2" data-lang="gameExpTitle">Expedition</h3>
+                    <h3 class="text-3xl font-bold mb-2" data-lang="gameFarforgeTitle">Farforge</h3>
                     <div>
                         <span class="inline-block bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full mb-4" data-lang="statusInDev">In Development</span>
                     </div>
-                    <p class="text-gray-300 mb-6" data-lang="gameExpDesc">
-                        A tower defense game currently in development, made in the style of old PS1 3D graphics...
+                    <p class="text-gray-300 mb-6" data-lang="gameFarforgeDesc">
+                        A tower defense game where you pilot a mech against bug swarms. In development on our own engine.
                     </p>
                     <div class="flex flex-wrap gap-4 items-center">
                         <button class="btn-primary opacity-50 cursor-not-allowed" disabled data-lang="ctaComingSoon">Coming Soon</button>
-                        <a href="#" data-page="page-game-expedition" class="text-red-500 hover:text-red-400 font-medium transition-colors" data-lang="ctaLearnMore">Learn More &rarr;</a>
+                        <a href="#" data-page="page-game-farforge" class="text-red-500 hover:text-red-400 font-medium transition-colors" data-lang="ctaLearnMore">Learn More &rarr;</a>
                     </div>
                 </div>
             </div>
@@ -646,65 +573,28 @@
         <div class="max-w-5xl mx-auto">
             <a href="#" data-page="page-games" class="btn-primary btn-secondary mb-8 inline-block text-sm" data-lang="ctaBackToGames">&larr; Back to Games</a>
 
-            <div class="placeholder-img w-full rounded-lg h-64 md:h-96"><span>Main Banner</span></div>
+            
 
-            <h2 class="section-title mt-8" data-lang="gameNeonTitle">Neon Light</h2>
+            <div><h2 class="section-title" data-lang="gameNeonTitle">Neon Light</h2></div>
             <p class="text-gray-300 mb-12 text-lg max-w-3xl" data-lang="gameNeonDescFull">
                 <!-- Full desc loaded via JS/Translation -->
             </p>
-
-            <h3 class="text-2xl font-bold mb-4 border-b border-gray-800 pb-2" data-lang="screenshots">Screenshots</h3>
-            <div class="slider-container mb-12" id="slider-neonlight">
-                <div class="slider-wrapper">
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 1</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 2</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 3</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 4</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 5</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 6</span></div>
-                </div>
-                <button class="slider-btn prev">&larr;</button>
-                <button class="slider-btn next">&rarr;</button>
-            </div>
-
-            <h3 class="text-2xl font-bold mb-4 border-b border-gray-800 pb-2" data-lang="trailer">Trailer</h3>
-            <div class="video-container">
-                <!-- Добавлен loading="lazy" -->
-                <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" title="Neon Light Trailer" frameborder="0" allowfullscreen loading="lazy"></iframe>
-            </div>
+            <a href="https://play.google.com/store/apps/details?id=com.DamagedRabbit.NeonLight" target="_blank" class="btn-primary btn-secondary" data-lang="ctaViewOnPlay">View on Google Play</a>
         </div>
     </section>
 
-    <!-- DETAIL: EXPEDITION -->
-    <section id="page-game-expedition" class="page-section">
+    <!-- DETAIL: FARFORGE -->
+    <section id="page-game-farforge" class="page-section">
         <div class="max-w-5xl mx-auto">
             <a href="#" data-page="page-games" class="btn-primary btn-secondary mb-8 inline-block text-sm" data-lang="ctaBackToGames">&larr; Back to Games</a>
 
-            <div class="placeholder-img w-full rounded-lg h-64 md:h-96"><span>Main Banner</span></div>
+            <img src="resources/farforge-banner.webp" alt="Farforge" width="1600" height="600" class="w-full h-auto rounded-lg">
 
-            <h2 class="section-title mt-8" data-lang="gameExpTitle">Expedition</h2>
-            <p class="text-gray-300 mb-12 text-lg max-w-3xl" data-lang="gameExpDescFull">
+            <h2 class="section-title mt-8" data-lang="gameFarforgeTitle">Farforge</h2>
+            <p class="text-gray-300 mb-12 text-lg max-w-3xl" data-lang="gameFarforgeDescFull">
                 <!-- Full desc loaded via JS -->
             </p>
-
-            <h3 class="text-2xl font-bold mb-4 border-b border-gray-800 pb-2" data-lang="screenshots">Screenshots</h3>
-            <div class="slider-container mb-12" id="slider-expedition">
-                <div class="slider-wrapper">
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 1</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 2</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 3</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 4</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 5</span></div>
-                    <div class="slide placeholder-img rounded-lg"><span>Screen 6</span></div>
-                </div>
-                <button class="slider-btn prev">&larr;</button>
-                <button class="slider-btn next">&rarr;</button>
-            </div>
-
-            <h3 class="text-2xl font-bold mb-4 border-b border-gray-800 pb-2" data-lang="trailer">Trailer</h3>
-            <div class="video-container">
-                <iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID" title="Expedition Trailer" frameborder="0" allowfullscreen loading="lazy"></iframe>
-            </div>
+            <a href="https://x.com/damagedrabbitit" target="_blank" class="btn-primary" data-lang="ctaFollowDev">Follow development on X</a>
         </div>
     </section>
 
@@ -722,7 +612,7 @@
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.317 4.369a19.791 19.791 0 00-4.885-1.515.074.074 0 00-.079.037c-.21.375-.444.864-.608 1.25a18.23 18.23 0 00-5.487 0 11.2 11.2 0 00-.608-1.25.074.074 0 00-.079-.037A19.791 19.791 0 003.683 4.37a.074.074 0 00-.04.059 19.388 19.388 0 00-1.602 6.999 16.538 16.538 0 00.946 5.174.074.074 0 00.057.06C4.7 17.114 6.64 18.008 8.5 18.52a.074.074 0 00.084-.04 15.19 15.19 0 001.07-1.785.074.074 0 00-.04-.1c-1.21-.45-2.221-1.026-3.033-1.66a.074.074 0 01.015-.116 14.004 14.004 0 002.433-1.288.074.074 0 01.062-.006c.115.06.23.12.344.184a.074.074 0 00.058.006 13.9 13.9 0 005.132 0 .074.074 0 00.058-.006c.115-.06.23-.12.344-.184a.074.074 0 01.062.006 14.004 14.004 0 002.433 1.288.074.074 0 01.015.116c-.812.635-1.822 1.21-3.033 1.66a.074.074 0 00-.04.1 15.19 15.19 0 001.07 1.785.074.074 0 00.084.04c1.86-.512 3.8-1.405 5.016-1.871a.074.074 0 00.057-.06 16.538 16.538 0 00.946-5.174 19.388 19.388 0 00-1.602-6.999.074.074 0 00-.04-.059z"/></svg>
                     <span>Discord</span>
                 </a>
-                <a href="https://x.com/RabbitDamaged" target="_blank" class="btn-primary flex items-center gap-2">
+                <a href="https://x.com/damagedrabbitit" target="_blank" class="btn-primary flex items-center gap-2">
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                     <span>Twitter (X)</span>
                 </a>
@@ -737,7 +627,7 @@
 <!-- =============================================== -->
 <footer class="w-full bg-black border-t border-gray-900 mt-auto">
     <div class="container mx-auto px-4 py-8 text-center text-gray-500">
-        <p class="mb-2">&copy; 2024 Damaged Rabbit. All rights reserved.</p>
+        <p class="mb-2">&copy; 2024&ndash;2026 Damaged Rabbit. All rights reserved.</p>
         <p class="text-sm italic" data-lang="motto">Optimization is more important than monetization.</p>
     </div>
 </footer>
@@ -770,17 +660,16 @@
             gameNeonDesc: "A casual runner game. The player's goal is simple: unlock all locations, collect all skins, and complete all achievements...",
             gameNeonDescFull: "A casual runner game. The player's goal is simple: unlock all locations, collect all skins, and complete all achievements. The game is designed so that everyone can immerse themselves in the gameplay and compete through leaderboards. A well-thought-out system of destructible environments and various power-ups will offer you an exciting gaming experience with moderate difficulty.",
             ctaViewOnPlay: "View on Google Play",
-            gameExpTitle: "Expedition",
+            gameFarforgeTitle: "Farforge",
             statusInDev: "In Development",
-            gameExpDesc: "A tower defense game currently in development, made in the style of old PS1 3D graphics...",
-            gameExpDescFull: "A tower defense game currently in development, made in the style of old PS1 3D graphics that combines modern elements for a more visually pleasing picture and animations.",
+            gameFarforgeDesc: "A tower defense game where you pilot a mech against bug swarms. In development on our own engine.",
+            gameFarforgeDescFull: "Farforge is a tower defense game where you pilot a mech. Your base is a factory ship that lands on alien planets: clear the bug swarm, build turrets and hold the landing site. The look is inspired by early 3D games, and everything runs on our own engine.",
             ctaComingSoon: "Coming Soon",
             contactTitle: "Get in Touch",
             contactDesc: "Follow us on social media or send us an email.",
             ctaLearnMore: "Learn More",
-            ctaBackToGames: "Back to Games",
-            screenshots: "Screenshots",
-            trailer: "Trailer"
+            ctaFollowDev: "Follow development on X",
+            ctaBackToGames: "Back to Games"
         },
         'ru': {
             label: "Русский",
@@ -804,17 +693,16 @@
             gameNeonDesc: "Это казуальная игра-раннер. Цель игрока проста: разблокировать все локации, собрать все скины и выполнить все достижения...",
             gameNeonDescFull: "Это казуальная игра-раннер. Цель игрока проста: разблокировать все локации, собрать все скины и выполнить все достижения. Игра разработана так, чтобы каждый мог погрузиться в игровой процесс и соревноваться через таблицы лидеров. Хорошо продуманная система разрушаемых окружений и различных усилений предложит вам захватывающий игровой опыт с умеренной сложностью.",
             ctaViewOnPlay: "Смотреть в Google Play",
-            gameExpTitle: "Expedition",
+            gameFarforgeTitle: "Farforge",
             statusInDev: "В Разработке",
-            gameExpDesc: "Игра в жанре тавер дефенс что находится на стадии разработки и выполненая в стиле старой 3д графики PS1...",
-            gameExpDescFull: "Игра в жанре тавер дефенс что находится на стадии разработки и выполненая в стиле старой 3д графики PS1 что совмещает современные элемента для более приятной глазу картинки и анимациям.",
+            gameFarforgeDesc: "Tower defense, где вы сами управляете мехом и сдерживаете рой жуков. В разработке на собственном движке.",
+            gameFarforgeDescFull: "Farforge – это tower defense, где вы сами управляете мехом. Ваша база – корабль-завод, который садится на чужие планеты: зачищайте рой, ставьте турели и удерживайте место высадки. Внешний вид вдохновлён ранними 3D-играми, а работает всё на нашем собственном движке.",
             ctaComingSoon: "Скоро",
             contactTitle: "Свяжитесь с нами",
             contactDesc: "Подписывайтесь на нас в социальных сетях или отправьте нам письмо.",
             ctaLearnMore: "Подробнее",
-            ctaBackToGames: "Назад к Играм",
-            screenshots: "Скриншоты",
-            trailer: "Трейлер"
+            ctaFollowDev: "Следить за разработкой в X",
+            ctaBackToGames: "Назад к Играм"
         },
         'ua': {
             label: "Українська",
@@ -838,17 +726,16 @@
             gameNeonDesc: "Це казуальна гра-ранер. Мета гравця проста: розблокувати всі локації, зібрати всі скіни та виконати всі досягнення...",
             gameNeonDescFull: "Це казуальна гра-ранер. Мета гравця проста: розблокувати всі локації, зібрати всі скіни та виконати всі досягнення. Гра розроблена так, щоб кожен міг поринути в ігровий процес та змагатися через таблиці лідерів. Добре продумана система руйнованих оточень та різних посилень запропонує вам захоплюючий ігровий досвід з помірною складністю.",
             ctaViewOnPlay: "Дивитися в Google Play",
-            gameExpTitle: "Expedition",
+            gameFarforgeTitle: "Farforge",
             statusInDev: "В Розробці",
-            gameExpDesc: "Гра в жанрі тавер дефенс, що знаходиться на стадії розробки і виконана в стилі старої 3D-графіки PS1...",
-            gameExpDescFull: "Гра в жанрі тавер дефенс, що знаходиться на стадії розробки і виконана в стилі старої 3D-графіки PS1, що поєднує сучасні елементи для більш приємної для ока картинки та анімацій.",
+            gameFarforgeDesc: "Tower defense, де ви самі керуєте мехом і стримуєте рій жуків. У розробці на власному рушії.",
+            gameFarforgeDescFull: "Farforge – це tower defense, де ви самі керуєте мехом. Ваша база – корабель-завод, що сідає на чужі планети: зачищайте рій, ставте турелі й утримуйте місце висадки. Вигляд натхнений ранніми 3D-іграми, а працює все на нашому власному рушії.",
             ctaComingSoon: "Незабаром",
             contactTitle: "Зв'яжіться з нами",
             contactDesc: "Слідкуйте за нами в соціальних мережах або надішліть нам електронного листа.",
             ctaLearnMore: "Докладніше",
-            ctaBackToGames: "Назад до Ігор",
-            screenshots: "Скріншоти",
-            trailer: "Трейлер"
+            ctaFollowDev: "Стежити за розробкою в X",
+            ctaBackToGames: "Назад до Ігор"
         },
         'zh': {
             label: "简体中文",
@@ -872,17 +759,16 @@
             gameNeonDesc: "一款休闲跑酷游戏。玩家的目标很简单：解锁所有地点，收集所有皮肤并完成所有成就...",
             gameNeonDescFull: "一款休闲跑酷游戏。玩家的目标很简单：解锁所有地点，收集所有皮肤并完成所有成就。游戏的设计让每个人都能沉浸在游戏中并通过排行榜进行竞争。精心设计的可破坏环境系统和各种强化道具将为您提供令人兴奋的游戏体验，难度适中。",
             ctaViewOnPlay: "在 Google Play 上查看",
-            gameExpTitle: "Expedition",
+            gameFarforgeTitle: "Farforge",
             statusInDev: "开发中",
-            gameExpDesc: "一款目前正在开发中的塔防游戏，采用旧式 PS1 3D 图形风格...",
-            gameExpDescFull: "一款目前正在开发中的塔防游戏，采用旧式 PS1 3D 图形风格，结合现代元素，带来更悦目的画面和动画。",
+            gameFarforgeDesc: "驾驶机甲对抗虫群的塔防游戏，正在使用自研引擎开发。",
+            gameFarforgeDescFull: "Farforge 是一款由你亲自驾驶机甲的塔防游戏。你的基地是一艘降落在外星球上的工厂飞船：清除虫群、建造炮塔、守住着陆点。画面风格受早期 3D 游戏启发，游戏运行在我们的自研引擎上。",
             ctaComingSoon: "即将推出",
             contactTitle: "联系我们",
             contactDesc: "在社交媒体上关注我们或给我们发送电子邮件。",
             ctaLearnMore: "了解更多",
-            ctaBackToGames: "返回游戏列表",
-            screenshots: "游戏截图",
-            trailer: "预告片"
+            ctaFollowDev: "在 X 上关注开发进展",
+            ctaBackToGames: "返回游戏列表"
         },
         'jp': {
             label: "日本語",
@@ -906,17 +792,16 @@
             gameNeonDesc: "カジュアルなランナーゲームです。プレイヤーの目標はシンプルで、すべての場所をアンロックし、すべてのスキンを集め、実績をコンプリートすることです...",
             gameNeonDescFull: "カジュアルなランナーゲームです。プレイヤーの目標はシンプルで、すべての場所をアンロックし、すべてのスキンを集め、実績をコンプリートすることです。誰もがゲームプレイに没頭し、リーダーボードを通じて競争できるように設計されています。破壊可能な環境と様々なパワーアップのシステムは、適度な難易度でエキサイティングなゲーム体験を提供します。",
             ctaViewOnPlay: "Google Playで見る",
-            gameExpTitle: "Expedition",
+            gameFarforgeTitle: "Farforge",
             statusInDev: "開発中",
-            gameExpDesc: "現在開発中のタワーディフェンスゲーム。PS1時代の3Dグラフィックスタイルを採用...",
-            gameExpDescFull: "現在開発中のタワーディフェンスゲーム。PS1時代の3Dグラフィックスタイルを採用しつつ、現代的な要素を組み合わせて、より目に心地よい映像とアニメーションを実現しています。",
+            gameFarforgeDesc: "メックを操縦して虫の群れと戦うタワーディフェンス。自社エンジンで開発中です。",
+            gameFarforgeDescFull: "Farforgeは、自分でメックを操縦するタワーディフェンスゲームです。拠点は異星に着陸する工場船。虫の群れを掃討し、タレットを建て、着陸地点を守り抜きましょう。初期の3Dゲームに着想を得たビジュアルで、自社エンジンで動いています。",
             ctaComingSoon: "近日公開",
             contactTitle: "お問い合わせ",
             contactDesc: "ソーシャルメディアでフォローするか、メールを送信してください。",
             ctaLearnMore: "詳細を見る",
-            ctaBackToGames: "ゲームに戻る",
-            screenshots: "スクリーンショット",
-            trailer: "トレーラー"
+            ctaFollowDev: "Xで開発状況をフォロー",
+            ctaBackToGames: "ゲームに戻る"
         }
     };
 
@@ -1041,25 +926,6 @@
             }, 400);
         }
 
-        // Слайдер
-        function initSlider(sliderId) {
-            const slider = document.getElementById(sliderId);
-            if (!slider) return;
-
-            const wrapper = slider.querySelector('.slider-wrapper');
-            const prevBtn = slider.querySelector('.slider-btn.prev');
-            const nextBtn = slider.querySelector('.slider-btn.next');
-
-            if (!wrapper) return;
-
-            prevBtn.addEventListener('click', () => {
-                wrapper.scrollBy({ left: -300, behavior: 'smooth' });
-            });
-            nextBtn.addEventListener('click', () => {
-                wrapper.scrollBy({ left: 300, behavior: 'smooth' });
-            });
-        }
-
         // Слушатели страниц
         pageLinks.forEach(link => {
             link.addEventListener('click', (e) => {
@@ -1084,8 +950,6 @@
 
 
 
-        initSlider('slider-neonlight');
-        initSlider('slider-expedition');
     });
 </script>
 </body>
